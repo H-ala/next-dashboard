@@ -58,10 +58,10 @@ export default function LoginPage() {
                 control={form.control}
                 render={({ field, fieldState }) => (
                   <Field data-invalid={fieldState.invalid}>
-                    <FieldLabel htmlFor="email">Email</FieldLabel>
+                    <FieldLabel htmlFor={field.name}>Email</FieldLabel>
                     <Input
                       {...field}
-                      id="email"
+                      id={field.name}
                       aria-invalid={fieldState.invalid}
                       placeholder="name@example.com"
                       type="email"
@@ -75,16 +75,16 @@ export default function LoginPage() {
                     )}
                   </Field>
                 )}
-              />{" "}
+              />
               <Controller
                 name="password"
                 control={form.control}
                 render={({ field, fieldState }) => (
                   <Field data-invalid={fieldState.invalid}>
-                    <FieldLabel htmlFor="password">Password</FieldLabel>
+                    <FieldLabel htmlFor={field.name}>Password</FieldLabel>
                     <Input
                       {...field}
-                      id="password"
+                      id={field.name}
                       aria-invalid={fieldState.invalid}
                       placeholder="Password"
                       type="password"
