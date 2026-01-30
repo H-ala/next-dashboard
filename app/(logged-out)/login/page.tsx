@@ -22,6 +22,8 @@ import {
   FieldDescription,
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
+import { PasswordInput } from "@/components/ui/password-input";
+import { useRouter } from "next/navigation";
 
 const formSchema = z.object({
   email: z.email("Enter a valid email address."),
@@ -29,6 +31,7 @@ const formSchema = z.object({
 });
 
 export default function LoginPage() {
+  const router = useRouter();
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: { email: "", password: "" },
@@ -37,6 +40,7 @@ export default function LoginPage() {
   const onSubmit = (data: z.infer<typeof formSchema>) => {
     console.log("login validation passed");
     console.log(data);
+    router.push("/dashboard");
   };
 
   return (
@@ -82,12 +86,11 @@ export default function LoginPage() {
                 render={({ field, fieldState }) => (
                   <Field data-invalid={fieldState.invalid}>
                     <FieldLabel htmlFor={field.name}>Password</FieldLabel>
-                    <Input
+                    <PasswordInput
                       {...field}
                       id={field.name}
                       aria-invalid={fieldState.invalid}
-                      placeholder="Password"
-                      type="password"
+                      placeholder="••••••••"
                     />
                     {fieldState.invalid && (
                       <FieldError errors={[fieldState.error]} />
@@ -96,7 +99,9 @@ export default function LoginPage() {
                 )}
               />
             </FieldGroup>
-            <Button type="submit" disabled={form.formState.isSubmitting}>Login</Button>
+            <Button type="submit" disabled={form.formState.isSubmitting}>
+              Login
+            </Button>
           </form>
         </CardContent>
         <CardFooter className="justify-between">
