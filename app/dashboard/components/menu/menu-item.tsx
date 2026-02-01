@@ -1,8 +1,10 @@
 "use client";
 
+import { DrawerContext } from "@/components/ui/drawer";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useContext } from "react";
 
 type menuItemProps = {
   children: React.ReactNode;
@@ -12,6 +14,7 @@ type menuItemProps = {
 export default function MenuItem({ children, href }: menuItemProps) {
   const pathname = usePathname();
   const isActive = pathname === href;
+  const { onClose } = useContext(DrawerContext);
   return (
     <li>
       <Link
@@ -23,6 +26,7 @@ export default function MenuItem({ children, href }: menuItemProps) {
           isActive &&
             "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground dark:hover:bg-primary ",
         )}
+        onClick={onClose}
       >
         {children}
       </Link>
