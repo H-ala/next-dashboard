@@ -9,7 +9,7 @@ export default function LandingPage() {
         <PersonStandingIcon size={50} className="text-pink-500" />
         SupportMe
       </h1>
-      <p>The best dashboard to manage customer support</p>
+      <p className="text-center">The best dashboard to manage customer support</p>
       <div className="flex gap-2 items-center">
         <Button asChild>
             <Link href="/login">Log in</Link>
@@ -19,6 +19,9 @@ export default function LandingPage() {
             <Link href="/sign-up">Sign up</Link>
         </Button>
       </div>
+      <Button asChild variant="ghost">
+        <Link href="/dashboard">Dashboard</Link>
+      </Button>
     </>
   );
 }

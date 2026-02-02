@@ -138,7 +138,7 @@ export default function SignupPage() {
   const accountType = form.watch("accountType");
   return (
     <>
-      <PersonStandingIcon size={50} />
+      <Link href="/"><PersonStandingIcon size={50} /></Link>
       <Card className="w-full max-w-sm" size="sm">
         <CardHeader>
           <CardTitle>Sign up</CardTitle>

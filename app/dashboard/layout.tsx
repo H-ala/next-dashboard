@@ -32,6 +32,7 @@ export default function DashboardLayout({
             <DrawerContent>
               <DrawerHeader>
               </DrawerHeader>
+              <DrawerTitle className="hidden">Mobile Menu</DrawerTitle>
               <MainMenu />
             </DrawerContent>
           </Drawer>

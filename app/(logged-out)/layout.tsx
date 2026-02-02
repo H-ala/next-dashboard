@@ -7,10 +7,10 @@ export default function LoggedOutLayout({
 }) {
   return (
     <>
-      <div className="flex flex-col gap-4 justify-center items-center min-h-screen p-24">
+      <div className="flex flex-col gap-4 justify-center items-center min-h-screen lg:p-24 p-5">
         {children}
       </div>
-      <LightDarkToggle className="fixed right-0 top-1/2" />
+      <LightDarkToggle className="fixed right-3 md:top-1/2 top-6" />
     </>
   );
 }

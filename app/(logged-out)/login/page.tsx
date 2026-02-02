@@ -45,7 +45,7 @@ export default function LoginPage() {
 
   return (
     <>
-      <PersonStandingIcon size={50} />
+      <Link href="/"><PersonStandingIcon size={50} /></Link>
       <Card className="w-full max-w-sm" size="sm">
         <CardHeader>
           <CardTitle>Login</CardTitle>

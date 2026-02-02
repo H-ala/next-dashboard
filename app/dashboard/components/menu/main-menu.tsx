@@ -12,7 +12,7 @@ export default function MainMenu({ className }: { className?: string }) {
       <header className="hidden md:block">
         <MenuTitle />
       </header>
-      <Separator className="hidden md:blcok my-4" />
+      <Separator className="hidden md:block my-4" />
       <ul className="grow">
         <MenuItem href="/dashboard">My dashboard</MenuItem>
         <MenuItem href="/dashboard/teams">Teams</MenuItem>
