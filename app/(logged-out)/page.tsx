@@ -6,7 +6,7 @@ export default function LandingPage() {
   return (
     <>
       <h1 className="flex items-center gap-2">
-        <PersonStandingIcon size={50} className="text-pink-500" />
+        <PersonStandingIcon size={50} className="text-violet-500" />
         SupportMe
       </h1>
       <p className="text-center">The best dashboard to manage customer support</p>

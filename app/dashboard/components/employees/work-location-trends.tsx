@@ -118,7 +118,7 @@ export default function WorkLocationTrends() {
           return value;
         }}
       />
-      <Bar dataKey="office" stackId="a" fill="#ec4899" />
+      <Bar dataKey="office" stackId="a" fill="#7f22fe" />
       <Bar dataKey="wfh" stackId="a" fill="#6b7280" radius={[4, 4, 0, 0]} />
     </BarChart>
   );

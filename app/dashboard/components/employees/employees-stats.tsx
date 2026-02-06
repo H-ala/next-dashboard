@@ -73,7 +73,7 @@ export default function EmployeesStats() {
             )}
           </CardFooter>
         </Card>
-        <Card className="border-pink-500 border">
+        <Card className="border-violet-500 border">
           {" "}
           <CardHeader className="-mb-2">
             <CardTitle className="text-base ">Employee of the month</CardTitle>
@@ -86,7 +86,7 @@ export default function EmployeesStats() {
             <span className="text-2xl">Colin Murry!</span>
           </CardContent>
           <CardFooter className="flex gap-2 items-center text-muted-foreground text-xs mt-auto">
-            <PartyPopperIcon className="text-pink-500" />
+            <PartyPopperIcon className="text-violet-500" />
             <span>Congratulations, Colin!</span>
           </CardFooter>
         </Card>

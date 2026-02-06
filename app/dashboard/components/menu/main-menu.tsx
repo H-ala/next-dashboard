@@ -23,7 +23,7 @@ export default function MainMenu({ className }: { className?: string }) {
       <Separator className="md:hidden mt-4 mb-3" />
       <footer className="flex gap-2 items-center">
         <Avatar>
-          <AvatarFallback className="bg-pink-300 dark:bg-pink-800">
+          <AvatarFallback className="bg-violet-300 dark:bg-violet-800">
             HA
           </AvatarFallback>
         </Avatar>
