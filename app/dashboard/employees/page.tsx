@@ -73,7 +73,7 @@ const employees: Employee[] = [
 ];
 
 export default async function EmployeesPage() {
-  await setTimeout(3000);
+  await setTimeout(2000);
   return (
     <Card>
       <CardHeader>

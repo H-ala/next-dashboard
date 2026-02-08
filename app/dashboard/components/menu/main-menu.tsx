@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 export default function MainMenu({ className }: { className?: string }) {
   return (
-    <nav className={cn("flex flex-col md:bg-muted overflow-auto p-4", className)}>
+    <nav className={cn("flex flex-col md:bg-muted p-4", className)}>
       <header className="hidden md:block">
         <MenuTitle />
       </header>

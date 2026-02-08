@@ -3,8 +3,8 @@ FROM node:20-alpine
 WORKDIR /app
 
 COPY package.json package-lock.json* ./
-
-RUN npm --registry="https://mirror-npm.runflare.com" install
+# --registry="https://mirror-npm.runflare.com"
+RUN npm install
 
 COPY . .
 

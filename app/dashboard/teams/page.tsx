@@ -1,7 +1,7 @@
+import TubesHero from "./tube-cursor";
+
 export default function TeamsPage() {
   return (
-    <div>
-      <h2>Teams</h2>
-    </div>
+      <TubesHero />
   );
 }

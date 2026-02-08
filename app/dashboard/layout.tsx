@@ -1,6 +1,13 @@
 "use client";
 
-import { Drawer, DrawerContent, DrawerDescription, DrawerHeader, DrawerTitle, DrawerTrigger } from "@/components/ui/drawer";
+import {
+  Drawer,
+  DrawerContent,
+  DrawerDescription,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerTrigger,
+} from "@/components/ui/drawer";
 import MainMenu from "./components/menu/main-menu";
 import MenuTitle from "./components/menu/menu-title";
 import { MenuIcon } from "lucide-react";
@@ -30,16 +37,16 @@ export default function DashboardLayout({
               <MenuIcon />
             </DrawerTrigger>
             <DrawerContent>
-              <DrawerHeader>
+              <DrawerHeader className="hidden">
+                <DrawerTitle>Mobile Menu</DrawerTitle>
               </DrawerHeader>
-              <DrawerTitle className="hidden">Mobile Menu</DrawerTitle>
               <MainMenu />
             </DrawerContent>
           </Drawer>
         </div>
       )}
-      <div className="overflow-auto py-2 px-4">
-        <h1 className="pb-4">Welcome back, Hosein!</h1>
+      <div className="md:overflow-auto py-2 px-4 relative">
+        <h1 className="pb-4 relative z-10">Welcome back, Hosein!</h1>
         {children}
       </div>
     </div>
