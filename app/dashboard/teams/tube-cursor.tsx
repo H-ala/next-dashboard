@@ -3,6 +3,7 @@
 import React, { useEffect, useRef } from "react";
 // @ts-ignore - Importing directly from CDN in TS can be tricky without the .d.ts above
 import TubesCursor from "threejs-components/build/cursors/tubes1.min.js";
+import MotionText from "../components/MotionText";
 
 interface TubeConfig {
   colors: string[];
@@ -75,12 +76,7 @@ const TubesHero: React.FC<TubesHeroProps> = ({
         className="fixed pointer-events-none mix-blend-lighten"
       />
       <div className="relative z-20 h-full flex flex-col items-center justify-center gap-4 pointer-events-none select-none">
-        <h2 className="uppercase drop-shadow-[0_0_20px_rgba(0,0,0,1)]">
-          {title}
-        </h2>
-        <h3 className="uppercase drop-shadow-[0_0_20px_rgba(0,0,0,1)]">
-          {subtitle}
-        </h3>
+        <MotionText text="Teams" />
       </div>
     </div>
   );

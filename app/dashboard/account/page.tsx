@@ -1,6 +1,9 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import ChaosButton from "./chaos-button";
+import MotionText from "../components/MotionText";
 
 export default function AccountPage() {
-  return <ChaosButton />;
+  return <MotionText text="Account" />;
+  {
+    /* <ChaosButton /> */
+  }
 }
