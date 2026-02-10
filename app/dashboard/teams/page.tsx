@@ -1,7 +1,9 @@
-import TubesHero from "./tube-cursor";
+import MotionText from "../components/MotionText";
+import ColorAvalanche from "./color-avalanche";
 
-export default function TeamsPage() {
-  return (
-      <TubesHero />
-  );
+export default function AccountPage() {
+  return <ColorAvalanche />
+  {
+    /* <ChaosButton /> */
+  }
 }

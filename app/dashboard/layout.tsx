@@ -25,7 +25,7 @@ export default function DashboardLayout({
     <div className="md:grid md:grid-cols-[250px_1fr] h-screen">
       <MainMenu className="hidden md:flex" />
       {!isDesktop && (
-        <div className="flex justify-between md:hidden sticky z-50 top-0 left-0 bg-background border-b border-border p-4">
+        <div className="flex justify-between items-center md:hidden sticky h-18 z-50 top-0 left-0 bg-background border-b border-border p-4">
           <MenuTitle />
           <Drawer
             direction="right"

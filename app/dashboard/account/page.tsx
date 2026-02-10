@@ -1,9 +1,8 @@
-import ChaosButton from "./chaos-button";
-import MotionText from "../components/MotionText";
+import TubesHero from "./tube-cursor";
 
-export default function AccountPage() {
-  return <MotionText text="Account" />;
-  {
-    /* <ChaosButton /> */
-  }
+export default function TeamsPage() {
+  return (
+      <TubesHero />
+  );
 }
+

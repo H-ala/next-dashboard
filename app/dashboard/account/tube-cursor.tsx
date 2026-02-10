@@ -70,13 +70,13 @@ const TubesHero: React.FC<TubesHeroProps> = ({
   };
 
   return (
-    <div className="absolute inset-0 h-screen" onClick={handleToggleColors}>
+    <div className="absolute inset-0 h-[calc(100dvh-4.5rem)] overflow-hidden" onClick={handleToggleColors}>
       <canvas
         ref={canvasRef}
         className="fixed pointer-events-none mix-blend-lighten"
       />
       <div className="relative z-20 h-full flex flex-col items-center justify-center gap-4 pointer-events-none select-none">
-        <MotionText text="Teams" />
+        <MotionText text="Account" />
       </div>
     </div>
   );
