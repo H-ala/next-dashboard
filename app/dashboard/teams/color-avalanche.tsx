@@ -56,6 +56,8 @@ const CSS_COLORS_MOBILE = [
   "Teal",
   "Turquoise",
   "IndianRed",
+  "Wheat",
+  "Lime",
 ];
 
 interface BodyPair {
@@ -357,8 +359,12 @@ export default function ColorAvalanche() {
         ref={sceneRef}
         className="absolute inset-0 pointer-events-none z-1"
       />
+      <div className="absolute inset-0 flex justify-center items-center">
+        <p className="uppercase font-bold text-xl md:text-5xl tracking-[1.3vh] md:tracking-[2.3vh]">
+          Comming Later!
+        </p>
+      </div>
       <div className="absolute inset-0 z-10 p-8 pointer-events-none">
-        <MotionText text="TEAMS" />
         <div className="flex justify-center md:justify-start gap-4 mt-[21.5vh] md:mt-[10vh] pointer-events-auto">
           <button
             id="btn-gravity"
