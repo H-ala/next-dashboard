@@ -33,6 +33,29 @@ const TubesHero: React.FC<TubesHeroProps> = ({
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const appRef = useRef<any>(null);
 
+  useEffect(() => {
+    const prev = {
+      overflow: document.body.style.overflow,
+      position: document.body.style.position,
+      width: document.body.style.width,
+      top: document.body.style.top,
+    };
+
+    const scrollY = window.scrollY;
+    document.body.style.overflow = "hidden";
+    document.body.style.position = "fixed";
+    document.body.style.width = "100%";
+    document.body.style.top = `-${scrollY}px`;
+
+    return () => {
+      document.body.style.overflow = prev.overflow;
+      document.body.style.position = prev.position;
+      document.body.style.width = prev.width;
+      document.body.style.top = prev.top;
+      window.scrollTo(0, scrollY);
+    };
+  }, []);
+
   const randomColors = (count: number): string[] => {
     return new Array(count).fill(0).map(
       () =>
@@ -72,13 +95,10 @@ const TubesHero: React.FC<TubesHeroProps> = ({
   return (
     <>
       <div
-        className="dark:block hidden dark:absolute inset-0 h-[calc(100dvh-4.5rem)] md:h-screen overflow-hidden"
+        className="absolute inset-0 h-screen overflow-hidden dark:opacity-100 opacity-0"
         onClick={handleToggleColors}
       >
-        <canvas
-          ref={canvasRef}
-          className="pointer-events-none"
-        />
+        <canvas ref={canvasRef} className="pointer-events-none" />
       </div>
       <MotionText text="Account" />
     </>
