@@ -196,13 +196,13 @@ const ChaosButton = ({ label = "Coming Later!" }: { label?: string }) => {
       onPointerLeave={handleRelease}
       // Prevents the browser from taking over the touch gesture for scrolling/zooming
       style={{ touchAction: "none" }}
-      className="relative w-60 h-16 rounded-full overflow-hidden bg-linear-to-b from-gray-200 to-gray-600"
+      className="relative w-48 h-14 md:w-60 md:h-16 rounded-full overflow-hidden bg-linear-to-b from-gray-200 to-gray-600"
     >
       <canvas
         ref={canvasRef}
         className="absolute inset-[1.6px] w-[calc(100%-4px)] h-[calc(100%-4px)] rounded-full pointer-events-none"
       />
-      <span className="relative z-10 text-white font-semibold tracking-wider uppercase mix-blend-difference pointer-events-none">
+      <span className="relative z-10 text-white font-semibold tracking-wider uppercase mix-blend-difference pointer-events-none select-none">
         {label}
       </span>
     </button>
