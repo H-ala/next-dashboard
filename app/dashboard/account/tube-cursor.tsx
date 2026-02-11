@@ -70,7 +70,7 @@ const TubesHero: React.FC<TubesHeroProps> = ({
   };
 
   return (
-    <div className="absolute inset-0 h-[calc(100dvh-4.5rem)] overflow-hidden" onClick={handleToggleColors}>
+    <div className="absolute inset-0 h-[calc(100dvh-4.5rem)] md:h-screen overflow-hidden" onClick={handleToggleColors}>
       <canvas
         ref={canvasRef}
         className="fixed pointer-events-none mix-blend-lighten"

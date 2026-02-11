@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useCallback } from "react";
 import MotionText from "../components/MotionText";
+import { useMediaQuery } from "@/hooks/use-media-query";
 
 declare global {
   interface Window {
@@ -9,148 +10,52 @@ declare global {
   }
 }
 
-const CSS_COLORS = [
-  "AliceBlue",
-  "AntiqueWhite",
-  "Aqua",
-  "Aquamarine",
-  "Azure",
-  "Beige",
-  "Bisque",
-  "Black",
-  "BlanchedAlmond",
-  "Blue",
-  "BlueViolet",
-  "Brown",
-  "BurlyWood",
+const CSS_COLORS_DESKTOP = [
   "CadetBlue",
-  "Chartreuse",
-  "Chocolate",
-  "Coral",
   "CornflowerBlue",
-  "Cornsilk",
   "Crimson",
-  "Cyan",
-  "DarkBlue",
-  "DarkCyan",
-  "DarkGoldenRod",
-  "DarkGray",
-  "DarkGreen",
-  "DarkKhaki",
-  "DarkMagenta",
-  "DarkOliveGreen",
-  "DarkOrange",
   "DarkOrchid",
-  "DarkRed",
-  "DarkSalmon",
-  "DarkSeaGreen",
   "DarkSlateBlue",
   "DarkSlateGray",
-  "DarkTurquoise",
-  "DarkViolet",
   "DeepPink",
-  "DeepSkyBlue",
-  "DimGray",
   "DodgerBlue",
-  "FireBrick",
-  "FloralWhite",
-  "ForestGreen",
-  "Fuchsia",
-  "Gainsboro",
-  "GhostWhite",
-  "Gold",
-  "GoldenRod",
-  "Gray",
-  "Green",
-  "GreenYellow",
-  "HoneyDew",
   "HotPink",
   "IndianRed",
-  "Indigo",
-  "Ivory",
-  "Khaki",
-  "Lavender",
-  "LavenderBlush",
-  "LawnGreen",
-  "LemonChiffon",
-  "LightBlue",
-  "LightCoral",
-  "LightCyan",
-  "LightGoldenRodYellow",
-  "LightGray",
-  "LightGreen",
-  "LightPink",
-  "LightSalmon",
   "LightSeaGreen",
-  "LightSkyBlue",
   "LightSlateGray",
   "LightSteelBlue",
-  "LightYellow",
   "Lime",
-  "LimeGreen",
-  "Linen",
-  "Magenta",
   "Maroon",
-  "MediumAquaMarine",
-  "MediumBlue",
   "MediumOrchid",
-  "MediumPurple",
   "MediumSeaGreen",
   "MediumSlateBlue",
   "MediumSpringGreen",
-  "MediumTurquoise",
   "MediumVioletRed",
   "MidnightBlue",
-  "MintCream",
-  "MistyRose",
-  "Moccasin",
-  "NavajoWhite",
-  "Navy",
-  "OldLace",
-  "Olive",
-  "OliveDrab",
   "Orange",
-  "OrangeRed",
-  "Orchid",
-  "PaleGoldenRod",
   "PaleGreen",
-  "PaleTurquoise",
-  "PaleVioletRed",
-  "PapayaWhip",
-  "PeachPuff",
-  "Peru",
   "Pink",
-  "Plum",
-  "PowderBlue",
-  "Purple",
-  "RebeccaPurple",
-  "Red",
   "RosyBrown",
   "RoyalBlue",
   "SaddleBrown",
   "Salmon",
-  "SandyBrown",
-  "SeaGreen",
-  "SeaShell",
-  "Sienna",
-  "Silver",
   "SkyBlue",
-  "SlateBlue",
-  "SlateGray",
-  "Snow",
-  "SpringGreen",
   "SteelBlue",
-  "Tan",
   "Teal",
-  "Thistle",
   "Tomato",
   "Turquoise",
-  "Violet",
   "Wheat",
-  "White",
-  "WhiteSmoke",
-  "Yellow",
-  "YellowGreen",
+];
+
+const CSS_COLORS_MOBILE = [
+  "HotPink",
+  "LightSlateGray",
+  "MediumSlateBlue",
+  "Pink",
+  "RoyalBlue",
+  "Teal",
+  "Turquoise",
+  "IndianRed",
 ];
 
 interface BodyPair {
@@ -167,6 +72,7 @@ export default function ColorAvalanche() {
   const bodiesDOMRef = useRef<BodyPair[]>([]);
   const animFrameRef = useRef<number>(0);
   const gravityOnRef = useRef(true);
+  const isDesktop = useMediaQuery("(min-width: 768px)");
 
   const getDimensions = useCallback(() => {
     const rect = containerRef.current?.getBoundingClientRect();
@@ -222,6 +128,8 @@ export default function ColorAvalanche() {
       const { width } = getDimensions();
       const padding = 50;
 
+      const CSS_COLORS = isDesktop ? CSS_COLORS_DESKTOP : CSS_COLORS_MOBILE;
+
       const shuffled = [...CSS_COLORS].sort(() => 0.5 - Math.random());
       const selected = shuffled.slice(0, 50);
 
@@ -243,6 +151,7 @@ export default function ColorAvalanche() {
         elem.className =
           "absolute flex items-center justify-center rounded-full font-bold text-sm tracking-wide cursor-grab active:cursor-grabbing active:scale-105 select-none border border-white/15 shadow-lg";
         elem.textContent = `Team ${teamNumber}`;
+        // elem.textContent = colorName;
         teamNumber++;
         // elem.style.width = `${boxWidth}px`;
         elem.style.width = "auto";
@@ -281,7 +190,7 @@ export default function ColorAvalanche() {
         Composite.add(world, body);
       });
     },
-    [getDimensions],
+    [getDimensions, isDesktop],
   );
 
   const startUpdateLoop = useCallback(() => {
@@ -437,20 +346,20 @@ export default function ColorAvalanche() {
   return (
     <div
       ref={containerRef}
-      className="absolute inset-0 h-[calc(100dvh-4.5rem)] overflow-hidden"
+      className="absolute inset-0 h-[calc(100dvh-4.5rem)] md:h-screen  overflow-hidden"
     >
       <canvas
         ref={canvasRef}
-        className="absolute inset-0 opacity-0 z-[5]"
+        className="absolute inset-0 opacity-0 z-5"
         style={{ pointerEvents: "auto" }}
       />
       <div
         ref={sceneRef}
-        className="absolute inset-0 pointer-events-none z-[1]"
+        className="absolute inset-0 pointer-events-none z-1"
       />
       <div className="absolute inset-0 z-10 p-8 pointer-events-none">
         <MotionText text="TEAMS" />
-        <div className="flex justify-center md:justify-start gap-4 mt-[15vh] pointer-events-auto">
+        <div className="flex justify-center md:justify-start gap-4 mt-[21.5vh] md:mt-[10vh] pointer-events-auto">
           <button
             id="btn-gravity"
             onClick={handleGravityToggle}
