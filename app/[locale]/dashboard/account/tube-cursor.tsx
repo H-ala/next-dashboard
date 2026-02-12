@@ -20,7 +20,7 @@ interface TubesHeroProps {
 }
 
 const TubesHero: React.FC<TubesHeroProps> = ({
-  title = "Teams",
+  title = "Account",
   subtitle = "Coming later!",
   initialConfig = {
     colors: ["#8a2be2", "#9b30ff", "#6a0dad"],
@@ -100,7 +100,7 @@ const TubesHero: React.FC<TubesHeroProps> = ({
       >
         <canvas ref={canvasRef} className="pointer-events-none" />
       </div>
-      <MotionText text="Account" />
+      <MotionText text={title} subtitle={subtitle}/>
     </>
   );
 };

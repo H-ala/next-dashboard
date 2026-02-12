@@ -10,7 +10,13 @@ const anton = Anton({
   display: "swap",
 });
 
-const MotionText = ({ text }: { text: string }) => {
+const MotionText = ({
+  text,
+  subtitle,
+}: {
+  text: string;
+  subtitle: string;
+}) => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -71,7 +77,7 @@ const MotionText = ({ text }: { text: string }) => {
 
         {/* H2 Section */}
         <h3 className="text-[1.4rem] md:text-[2.3rem] tracking-[1.5vw] uppercase leading-none">
-          comming later!
+          {subtitle}
         </h3>
       </div>
     </div>

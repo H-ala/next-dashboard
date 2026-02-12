@@ -1,0 +1,190 @@
+{
+  "index": {
+    "title": "SupportMe",
+    "description": "The best dashboard to manage customer support",
+    "login": "Log in",
+    "signup": "Sign up",
+    "dashboard": "Dashboard"
+  },
+  "login": {
+    "title": "Login",
+    "description": "Login to your SupporMe account",
+    "formData": {
+      "emailLabel": "Email",
+      "emailDescription": "This is the email address you signed up to SupportMe with",
+      "passwordLabel": "Password"
+    },
+    "button": "Login",
+    "footer": {
+      "content": "Don't have an account?",
+      "button": "Sign up"
+    }
+  },
+  "signup": {
+    "title": "Sign up",
+    "description": "Sign up for a new SupporMe account",
+    "formData": {
+      "emailLabel": "Email",
+      "accountType": {
+        "label": "Account Type",
+        "selectItem1": "Personal",
+        "selectItem2": "Company"
+      },
+      "companyNameLabel": "Company Name",
+      "numberOfEmployeesLabel": "Employees",
+      "dob": { "label": "Date of birth", "content": "Pick a date" },
+      "passwordLabel": "Password",
+      "passwordConfirmLabel": "Confirm password",
+      "acceptTerms": {
+        "label": "I accept the terms and conditions",
+        "description": {
+          "outOfLink": "By signing up you agree to our",
+          "inLink": "terms and conditions"
+        }
+      }
+    },
+    "button": "Sign up",
+    "footer": {
+      "content": "Already have an account?",
+      "button": "Login"
+    }
+  },
+  "dashboard": {
+    "title": "Welcome back, Hosein!",
+    "tabs": { "tabTrigger1": "Employees stats", "tabTrigger2": "Teams stats" },
+    "employeesTabContent": {
+      "totalEmployees": { "title": "Total employees", "content": "View all" },
+      "employeesPresent": {
+        "title": "Employees present",
+        "content": "% of employees are present"
+      },
+      "employeeOfTheMonth": {
+        "title": "Employee of the month",
+        "content": "Colin Murry!",
+        "footer": "Congratulations, Colin!"
+      },
+      "employeeWorkLocationTrends": {
+        "title": "Employee work location trends",
+        "content": {
+          "chart": { "value1": "Work from home", "value2": "Work from office" }
+        }
+      }
+    },
+    "teamsTabContent": {
+      "totalTeams": {
+        "title": "Total teams",
+        "content": "8",
+        "content2": "View all"
+      },
+      "teamLeaders": {
+        "title": "Team leaders",
+        "content": {
+          "teamLeaders": {
+            "one": { "firstName": "Colin", "lastName": "Murray" },
+            "two": { "firstName": "Tom", "lastName": "Phillips" },
+            "three": { "firstName": "Liam", "lastName": "Fuentes" },
+            "four": { "firstName": "Tina", "lastName": "Fey" },
+            "five": { "firstName": "Katie", "lastName": "Johnson" },
+            "six": { "firstName": "Tina", "lastName": "Jones" },
+            "seven": { "firstName": "Amy", "lastName": "Adams" },
+            "eight": { "firstName": "Ryan", "lastName": "Lopez" },
+            "nine": { "firstName": "Jenny", "lastName": "Jones" }
+          }
+        }
+      },
+      "teamDistribution": {
+        "title": "Team distribution",
+        "content": {
+          "chart": { "value1": "Delta", "value2": "Alpha", "value3": "Canary" }
+        }
+      },
+      "supportTicketsResolved": {
+        "title": "Support tickets resolved",
+        "content": {
+          "chart": {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ]
+          }
+        }
+      }
+    },
+    "account": { "title": "Account", "subtitle": "Coming later!" },
+    "employees": {
+      "title": "Employees",
+      "employeesData": {
+        "one": {
+          "firstName": "Colin",
+          "lastName": "Murray",
+          "teamName": "alpha"
+        },
+        "two": {
+          "firstName": "Tom",
+          "lastName": "Phillips",
+          "teamName": "alpha"
+        },
+        "three": {
+          "firstName": "Liam",
+          "lastName": "Fuentes",
+          "teamName": "alpha"
+        },
+        "four": {
+          "firstName": "Tina",
+          "lastName": "Fey",
+          "teamName": "canary"
+        },
+        "five": {
+          "firstName": "Katie",
+          "lastName": "Johnson",
+          "teamName": "canary"
+        },
+        "six": {
+          "firstName": "Tina",
+          "lastName": "Jones",
+          "teamName": "canary"
+        },
+        "seven": {
+          "firstName": "Amy",
+          "lastName": "Adams",
+          "teamName": "delta"
+        },
+        "eight": {
+          "firstName": "Ryan",
+          "lastName": "Lopez",
+          "teamName": "delta"
+        },
+        "nine": {
+          "firstName": "Jenny",
+          "lastName": "Jones",
+          "teamName": "delta"
+        }
+      },
+      "columns": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "team": "Team"
+      },
+      "isTeamLeaderContent": "Team leader"
+    },
+    "settings": { "label": "Coming Later!" },
+    "teams": {
+      "label": "Coming Later!",
+      "buttons": {
+        "value1": "Zero Gravity",
+        "value2": "Restore Gravity",
+        "value3": "Explode"
+      }
+    }
+  }
+}
