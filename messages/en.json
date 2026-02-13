@@ -14,6 +14,10 @@
       "emailDescription": "This is the email address you signed up to SupportMe with",
       "passwordLabel": "Password"
     },
+    "formValidation": {
+      "email": "Enter a valid email address",
+      "password": "Password is required"
+    },
     "button": "Login",
     "footer": {
       "content": "Don't have an account?",
@@ -38,10 +42,22 @@
       "acceptTerms": {
         "label": "I accept the terms and conditions",
         "description": {
-          "outOfLink": "By signing up you agree to our",
+          "outOfLink": "By signing up you agree to our ",
           "inLink": "terms and conditions"
         }
       }
+    },
+    "formValidation": {
+      "email": "Enter a valid email address",
+      "password": {
+        "shortChar": "Password must contain at least 8 characters",
+        "specialChar": "Password must contain at least 1 special character and 1 uppercase letter"
+      },
+      "passwordConfirm": "Passwords do not match",
+      "companyName": "Company name is required",
+      "numberOfEmployees": "Number of employees is required",
+      "dob": "You must be at least 18 years old",
+      "acceptTerms": "You must accept the terms and conditions"
     },
     "button": "Sign up",
     "footer": {
@@ -51,6 +67,18 @@
   },
   "dashboard": {
     "title": "Welcome back, Hosein!",
+    "menu": {
+      "title": "SupportMe",
+      "items": {
+        "dashboard": "My dashboard",
+        "teams": "Teams",
+        "employees": "Employees",
+        "account": "Account",
+        "settings": "Settings"
+      },
+      "avatarFallback": "HA",
+      "logout": "Logout"
+    },
     "tabs": { "tabTrigger1": "Employees stats", "tabTrigger2": "Teams stats" },
     "employeesTabContent": {
       "totalEmployees": { "title": "Total employees", "content": "View all" },
@@ -66,7 +94,21 @@
       "employeeWorkLocationTrends": {
         "title": "Employee work location trends",
         "content": {
-          "chart": { "value1": "Work from home", "value2": "Work from office" }
+          "months": {
+            "1": "Jan",
+            "2": "Feb",
+            "3": "Mar",
+            "4": "Apr",
+            "5": "May",
+            "6": "Jun",
+            "7": "Jul",
+            "8": "Aug",
+            "9": "Sep",
+            "10": "Oct",
+            "11": "Nov",
+            "12": "Dec"
+          },
+          "chart": { "wfh": "Work from home", "wfo": "Work from office" }
         }
       }
     },
@@ -95,27 +137,30 @@
       "teamDistribution": {
         "title": "Team distribution",
         "content": {
-          "chart": { "value1": "Delta", "value2": "Alpha", "value3": "Canary" }
+          "chart": { "delta": "Delta", "alpha": "Alpha", "canary": "Canary" }
         }
       },
       "supportTicketsResolved": {
         "title": "Support tickets resolved",
         "content": {
           "chart": {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec"
-            ]
+            "months": {
+              "1": "Jan",
+              "2": "Feb",
+              "3": "Mar",
+              "4": "Apr",
+              "5": "May",
+              "6": "Jun",
+              "7": "Jul",
+              "8": "Aug",
+              "9": "Sep",
+              "10": "Oct",
+              "11": "Nov",
+              "12": "Dec"
+            },
+            "delta": "Delta",
+            "alpha": "Alpha",
+            "canary": "Canary"
           }
         }
       }
@@ -170,21 +215,25 @@
           "teamName": "delta"
         }
       },
-      "columns": {
+      "createColumns": {
         "firstName": "First name",
         "lastName": "Last name",
-        "team": "Team"
-      },
-      "isTeamLeaderContent": "Team leader"
+        "team": "Team",
+        "isTeamLeaderContent": "Team leader"
+      }
     },
     "settings": { "label": "Coming Later!" },
     "teams": {
       "label": "Coming Later!",
       "buttons": {
-        "value1": "Zero Gravity",
-        "value2": "Restore Gravity",
-        "value3": "Explode"
+        "zeroGravity": "Zero Gravity",
+        "restoreGravity": "Restore Gravity",
+        "explode": "Explode"
       }
     }
+  },
+  "lightDarkTitle": {
+    "enableLight": "Enable light mode",
+    "enableDark": "Enable dark mode"
   }
 }

@@ -1,6 +1,6 @@
 {
   "index": {
-    "title": "ساپورت‌می",
+    "title": "SupportMe",
     "description": "بهترین داشبورد برای مدیریت پشتیبانی مشتریان",
     "login": "ورود",
     "signup": "ثبت‌نام",
@@ -8,11 +8,15 @@
   },
   "login": {
     "title": "ورود",
-    "description": "وارد حساب کاربری ساپورت‌می خود شوید",
+    "description": "وارد حساب SupportMe خود شوید",
     "formData": {
       "emailLabel": "ایمیل",
-      "emailDescription": "ایمیلی که با آن در ساپورت‌می ثبت‌نام کرده‌اید",
+      "emailDescription": "این ایمیلی است که با آن در SupportMe ثبت‌نام کرده‌اید",
       "passwordLabel": "رمز عبور"
+    },
+    "formValidation": {
+      "email": "آدرس ایمیل معتبر وارد کنید",
+      "password": "رمز عبور الزامی است"
     },
     "button": "ورود",
     "footer": {
@@ -22,7 +26,7 @@
   },
   "signup": {
     "title": "ثبت‌نام",
-    "description": "ایجاد یک حساب کاربری جدید در ساپورت‌می",
+    "description": "برای یک حساب جدید SupportMe ثبت‌نام کنید",
     "formData": {
       "emailLabel": "ایمیل",
       "accountType": {
@@ -34,35 +38,53 @@
       "numberOfEmployeesLabel": "تعداد کارکنان",
       "dob": { "label": "تاریخ تولد", "content": "یک تاریخ انتخاب کنید" },
       "passwordLabel": "رمز عبور",
-      "passwordConfirmLabel": "تکرار رمز عبور",
+      "passwordConfirmLabel": "تأیید رمز عبور",
       "acceptTerms": {
-        "label": "شرایط و قوانین را می‌پذیرم",
+        "label": "من شرایط و قوانین را می‌پذیرم",
         "description": {
-          "outOfLink": "با ثبت‌نام، شما با",
+          "outOfLink": "با ثبت‌نام، شما موافقت خود را با ",
           "inLink": "شرایط و قوانین"
         }
       }
     },
+    "formValidation": {
+      "email": "آدرس ایمیل معتبر وارد کنید",
+      "password": {
+        "shortChar": "رمز عبور باید حداقل ۸ کاراکتر داشته باشد",
+        "specialChar": "رمز عبور باید حداقل شامل یک کاراکتر خاص و یک حرف بزرگ باشد"
+      },
+      "passwordConfirm": "رمزهای عبور مطابقت ندارند",
+      "companyName": "نام شرکت الزامی است",
+      "numberOfEmployees": "تعداد کارکنان الزامی است",
+      "dob": "شما باید حداقل ۱۸ سال داشته باشید",
+      "acceptTerms": "شما باید قوانین و شرایط را بپذیرید"
+    },
     "button": "ثبت‌نام",
     "footer": {
-      "content": "قبلاً ثبت‌نام کرده‌اید؟",
+      "content": "حساب کاربری دارید؟",
       "button": "ورود"
     }
   },
   "dashboard": {
-    "title": "خوش آمدی، حسین!",
-    "tabs": {
-      "tabTrigger1": "آمار کارکنان",
-      "tabTrigger2": "آمار تیم‌ها"
-    },
-    "employeesTabContent": {
-      "totalEmployees": {
-        "title": "مجموع کارکنان",
-        "content": "مشاهده همه"
+    "title": "خوش آمدید، حسین!",
+    "menu": {
+      "title": "SupportMe",
+      "items": {
+        "dashboard": "داشبورد من",
+        "teams": "تیم‌ها",
+        "employees": "کارمندان",
+        "account": "حساب کاربری",
+        "settings": "تنظیمات"
       },
+      "avatarFallback": "HA",
+      "logout": "خروج"
+    },
+    "tabs": { "tabTrigger1": "آمار کارمندان", "tabTrigger2": "آمار تیم‌ها" },
+    "employeesTabContent": {
+      "totalEmployees": { "title": "کل کارمندان", "content": "مشاهده همه" },
       "employeesPresent": {
-        "title": "کارکنان حاضر",
-        "content": "درصد کارکنان حاضر"
+        "title": "کارمندان حاضر",
+        "content": "% از کارمندان حاضر هستند"
       },
       "employeeOfTheMonth": {
         "title": "کارمند ماه",
@@ -70,19 +92,30 @@
         "footer": "تبریک به کالین!"
       },
       "employeeWorkLocationTrends": {
-        "title": "روند محل کار کارکنان",
+        "title": "روند محل کار کارمندان",
         "content": {
-          "chart": {
-            "value1": "دورکاری",
-            "value2": "حضور در دفتر"
-          }
+          "months": {
+            "1": "فروردین",
+            "2": "اردیبهشت",
+            "3": "خرداد",
+            "4": "تیر",
+            "5": "مرداد",
+            "6": "شهریور",
+            "7": "مهر",
+            "8": "آبان",
+            "9": "آذر",
+            "10": "دی",
+            "11": "بهمن",
+            "12": "اسفند"
+          },
+          "chart": { "wfh": "کار از خانه", "wfo": "کار در دفتر" }
         }
       }
     },
     "teamsTabContent": {
       "totalTeams": {
-        "title": "مجموع تیم‌ها",
-        "content": "۸",
+        "title": "کل تیم‌ها",
+        "content": "8",
         "content2": "مشاهده همه"
       },
       "teamLeaders": {
@@ -91,7 +124,7 @@
           "teamLeaders": {
             "one": { "firstName": "کالین", "lastName": "موری" },
             "two": { "firstName": "تام", "lastName": "فیلیپس" },
-            "three": { "firstName": "لیام", "lastName": "فوئنتس" },
+            "three": { "firstName": "لیام", "lastName": "فونتس" },
             "four": { "firstName": "تینا", "lastName": "فی" },
             "five": { "firstName": "کیتی", "lastName": "جانسون" },
             "six": { "firstName": "تینا", "lastName": "جونز" },
@@ -104,72 +137,52 @@
       "teamDistribution": {
         "title": "توزیع تیم‌ها",
         "content": {
-          "chart": {
-            "value1": "دلتا",
-            "value2": "آلفا",
-            "value3": "کناری"
-          }
+          "chart": { "delta": "دلتا", "alpha": "آلفا", "canary": "کناری" }
         }
       },
       "supportTicketsResolved": {
-        "title": "تیکت‌های حل‌شده پشتیبانی",
+        "title": "تیکت‌های پشتیبانی حل شده",
         "content": {
           "chart": {
-            "months": [
-              "ژانویه",
-              "فوریه",
-              "مارس",
-              "آوریل",
-              "مه",
-              "ژوئن",
-              "جولای",
-              "آگوست",
-              "سپتامبر",
-              "اکتبر",
-              "نوامبر",
-              "دسامبر"
-            ]
+            "months": {
+              "1": "فروردین",
+              "2": "اردیبهشت",
+              "3": "خرداد",
+              "4": "تیر",
+              "5": "مرداد",
+              "6": "شهریور",
+              "7": "مهر",
+              "8": "آبان",
+              "9": "آذر",
+              "10": "دی",
+              "11": "بهمن",
+              "12": "اسفند"
+            },
+            "delta": "دلتا",
+            "alpha": "آلفا",
+            "canary": "کناری"
           }
         }
       }
     },
-    "account": {
-      "title": "حساب کاربری",
-      "subtitle": "به‌زودی اضافه می‌شود!"
-    },
+    "account": { "title": "حساب کاربری", "subtitle": "در آینده اضافه خواهد شد!"},
     "employees": {
-      "title": "کارکنان",
+      "title": "کارمندان",
       "employeesData": {
-        "one": {
-          "firstName": "کالین",
-          "lastName": "موری",
-          "teamName": "آلفا"
-        },
-        "two": {
-          "firstName": "تام",
-          "lastName": "فیلیپس",
-          "teamName": "آلفا"
-        },
+        "one": { "firstName": "کالین", "lastName": "موری", "teamName": "آلفا" },
+        "two": { "firstName": "تام", "lastName": "فیلیپس", "teamName": "آلفا" },
         "three": {
           "firstName": "لیام",
-          "lastName": "فوئنتس",
+          "lastName": "فونتس",
           "teamName": "آلفا"
         },
-        "four": {
-          "firstName": "تینا",
-          "lastName": "فی",
-          "teamName": "کناری"
-        },
+        "four": { "firstName": "تینا", "lastName": "فی", "teamName": "کناری" },
         "five": {
           "firstName": "کیتی",
           "lastName": "جانسون",
           "teamName": "کناری"
         },
-        "six": {
-          "firstName": "تینا",
-          "lastName": "جونز",
-          "teamName": "کناری"
-        },
+        "six": { "firstName": "تینا", "lastName": "جونز", "teamName": "کناری" },
         "seven": {
           "firstName": "امی",
           "lastName": "آدامز",
@@ -180,29 +193,27 @@
           "lastName": "لوپز",
           "teamName": "دلتا"
         },
-        "nine": {
-          "firstName": "جنی",
-          "lastName": "جونز",
-          "teamName": "دلتا"
-        }
+        "nine": { "firstName": "جنی", "lastName": "جونز", "teamName": "دلتا" }
       },
-      "columns": {
+      "createColumns": {
         "firstName": "نام",
         "lastName": "نام خانوادگی",
-        "team": "تیم"
-      },
-      "isTeamLeaderContent": "رهبر تیم"
+        "team": "تیم",
+        "isTeamLeaderContent": "رهبر تیم"
+      }
     },
-    "settings": {
-      "label": "به‌زودی اضافه می‌شود!"
-    },
+    "settings": { "label": "در آینده اضافه خواهد شد!" },
     "teams": {
-      "label": "به‌زودی اضافه می‌شود!",
+      "label": "در آینده اضافه خواهد شد!",
       "buttons": {
-        "value1": "حالت بی‌وزنی",
-        "value2": "بازگرداندن جاذبه",
-        "value3": "انفجار"
+        "zeroGravity": "بی‌وزنی",
+        "restoreGravity": "بازگرداندن گرانش",
+        "explode": "انفجار"
       }
     }
+  },
+  "lightDarkTitle": {
+    "enableLight": "فعال‌سازی حالت روشن",
+    "enableDark": "فعال‌سازی حالت تاریک"
   }
 }
