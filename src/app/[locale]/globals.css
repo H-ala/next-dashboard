@@ -217,3 +217,16 @@
     font-size: 1rem;
   }
 }
+
+.recharts-wrapper,
+.recharts-wrapper * {
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+.char-wrapper {
+  will-change: transform;
+  transform: translateZ(0); /* Trigger hardware acceleration */
+  backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+}

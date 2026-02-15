@@ -10,13 +10,7 @@ const anton = Anton({
   display: "swap",
 });
 
-const MotionText = ({
-  text,
-  subtitle,
-}: {
-  text: string;
-  subtitle: string;
-}) => {
+const MotionText = ({ text, subtitle }: { text: string; subtitle: string }) => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -32,6 +26,7 @@ const MotionText = ({
           y: `-${randDistance}vw`,
           duration: speed,
           ease: "power1.inOut",
+          force3D: true, // Forces GPU layer
           onComplete: () => {
             gsap.set(wrapper, { y: "0vw" });
             animateChar(); // Restart this character's animation
@@ -48,7 +43,8 @@ const MotionText = ({
   }, []);
 
   return (
-    <div className="absolute inset-0 h-[calc(100dvh-4.5rem)] md:h-screen flex flex-col justify-center items-center overflow-hidden select-none">
+    // <div className="absolute  inset-0 h-[calc(100dvh-4.5rem)] md:h-screen flex flex-col justify-center items-center overflow-hidden select-none">
+    <div className="relative text-center mt-[15vh] md:mt-[20vh] flex flex-col justify-center items-center overflow-hidden select-none">
       <div className={`text-center ${anton.className}`}>
         {/* H1 Section */}
         <h2
@@ -56,7 +52,10 @@ const MotionText = ({
           className="relative overflow-hidden text-[5rem] md:text-[13.5rem] leading-none tracking-[1vw] uppercase mb-[3vh]"
         >
           {text.split("").map((char, i) => (
-            <span key={i} className="char-wrapper relative inline-block">
+            <span
+              key={i}
+              className="char-wrapper relative inline-block [antialiased] [transform-style:preserve-3d]"
+            >
               {/* Original Char */}
               <span
                 className="char relative inline-block after:content-[attr(data-char)] after:absolute after:left-0 after:top-full before:content-[attr(data-char)] before:absolute before:left-0 before:bottom-full"

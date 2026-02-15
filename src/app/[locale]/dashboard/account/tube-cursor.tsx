@@ -3,7 +3,7 @@
 import React, { useEffect, useRef } from "react";
 // @ts-ignore - Importing directly from CDN in TS can be tricky without the .d.ts above
 import TubesCursor from "threejs-components/build/cursors/tubes1.min.js";
-import MotionText from "../components/MotionText";
+import MotionText from "./MotionText";
 
 import { useTranslations, useLocale } from "next-intl";
 import { cn } from "@/lib/utils";

@@ -42,8 +42,9 @@
       "acceptTerms": {
         "label": "I accept the terms and conditions",
         "description": {
-          "outOfLink": "By signing up you agree to our ",
-          "inLink": "terms and conditions"
+          "outOfLinkStart": "By signing up you agree to our",
+          "inLink": "terms and conditions",
+          "outOfLinkEnd": ""
         }
       }
     },

@@ -11,7 +11,7 @@
     "description": "وارد حساب SupportMe خود شوید",
     "formData": {
       "emailLabel": "ایمیل",
-      "emailDescription": "این ایمیلی است که با آن در SupportMe ثبت‌نام کرده‌اید",
+      "emailDescription": "ایمیلی که با آن در SupportMe ثبت‌نام کرده‌اید",
       "passwordLabel": "رمز عبور"
     },
     "formValidation": {
@@ -42,8 +42,10 @@
       "acceptTerms": {
         "label": "من شرایط و قوانین را می‌پذیرم",
         "description": {
-          "outOfLink": "با ثبت‌نام، شما موافقت خود را با ",
-          "inLink": "شرایط و قوانین"
+          "outOfLink": "با ثبت‌نام، شما موافقت خود را با",
+          "outOfLinkStart": "با تکمیل ثبت‌نام، موافقت خود با",
+          "inLink": "شرایط و قوانین",
+          "outOfLinkEnd": "را اعلام می‌کنید"
         }
       }
     },

@@ -411,10 +411,13 @@ export default function SignupPage() {
                         {t("formData.acceptTerms.label")}
                       </FieldLabel>
                       <FieldDescription>
-                        {t("formData.acceptTerms.description.outOfLink")}
+                        {t("formData.acceptTerms.description.outOfLinkStart")}
+                        &nbsp;
                         <Link href="/" className="text-primary">
                           {t("formData.acceptTerms.description.inLink")}
                         </Link>
+                        &nbsp;
+                        {t("formData.acceptTerms.description.outOfLinkEnd")}
                       </FieldDescription>
                       {fieldState.invalid && (
                         <FieldError errors={[fieldState.error]} />

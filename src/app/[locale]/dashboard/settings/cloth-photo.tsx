@@ -457,7 +457,7 @@ export default function ClothPhoto({
         }
         style={{ overflow: "hidden" }}
       />
-      <div className="text-center -mt-[30.5vh]">
+      <div className="text-center -mt-[33vh]">
         <ChaosButton label={t("label")} />
       </div>
     </div>
